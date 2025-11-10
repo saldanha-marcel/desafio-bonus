@@ -1,0 +1,29 @@
+{
+    "total_funcionarios_por_area": {
+        "Vendas": 2,
+        "TI": 2,
+        "Financeiro": 1,
+        "Operações": 1
+    },
+    "salario_medio_por_area": {
+        "Financeiro": 0.0,
+        "Operações": 5100.0,
+        "TI": 6550.0,
+        "Vendas": 4650.0
+    },
+    "bonus_total_geral": 8276.0,
+    "top_3_funcionarios_por_bonus": [
+        {
+            "nome": "Maria Alves",
+            "bonus_final": 1732.0
+        },
+        {
+            "nome": "Ana Souza",
+            "bonus_final": 1450.0
+        },
+        {
+            "nome": "Pedro Santos",
+            "bonus_final": 1408.0
+        }
+    ]
+}

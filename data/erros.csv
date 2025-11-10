@@ -1,0 +1,5 @@
+id,nome,area,salario,bonus_percentual,motivo
+4,Daniel 9,TI,5200,0.1,Nome inválido
+5,,RH,3800,0.15,Nome vazio
+6,Elisa Prado,Financeiro,6100,-0.05,Bônus inválido
+8,João Silva,Operações,5300,abc,Bônus não numérico
